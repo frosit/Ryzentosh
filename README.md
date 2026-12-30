@@ -11,9 +11,11 @@ __Disclaimer:__ I am not responsible for any damage to your hardware or software
 
 - [FROSIT Ryzentosh](#frosit-ryzentosh)
   - [Table of Contents](#table-of-contents)
-  - [Hardware](#hardware)
   - [Software](#software)
-  - [Notes](#notes)
+  - [Hardware](#hardware)
+  - [Ryzentosh](#ryzentosh)
+  - [Caveats & known issues](#caveats--known-issues)
+  - [Document structure & Updating](#document-structure--updating)
 
 ## Software
 
@@ -109,6 +111,23 @@ See: [BIOS settings](https://dortania.github.io/OpenCore-Install-Guide/AMD/zen.h
 
 @TODO add sections on running high boost clocks while undervolting.
 
+
+## Caveats & known issues
+
+Recorded from the caveats/improvements list @frosit noted in issue #5 (October 2023), so these known issues live in the docs instead of only in the issue tracker. Some may have improved since they were noted - the EFI/kext config has changed since then (for example, merged PR #8 added the Fenvi/Broadcom Wi-Fi kexts under `EFI/OC/Kexts`) - so re-check them against your own setup before drawing conclusions.
+
+**Caveats** (as listed in issue #5)
+
+* several popups are behaving annoyingly
+* Left and right audio seems to switch by itself, not even on left and right which is very annoying
+* Bluetooth is missing
+* No virtualisation/hypervisor....
+
+**Improvements** (as listed in issue #5)
+
+* all of the above
+* there seems to be quite some messages in logs, it looks like there may be some disk / partitioning / permissions issues currently.
+* Sometimes, after booting via OpenCore, it does a reboot after loading EFI instead of booting OSX
 
 # Document structure & Updating
 
